@@ -10,3 +10,4 @@ HC-SR04 ECHO
      |
     GND
 ```
+Amaliyot uchun ishlatganligim uchun rasberry pi 5 ni ishlatdim.
